@@ -31,3 +31,13 @@ print(course.lower())
 print(course.find('y')) #found the first index
 print(course.find('O')) #there is no capital O and that's why the result will be -1
 print(course.find('beginners')) #it starts at index 11
+print(course.replace('beginners', 'absolute beginners'))
+print(course.replace('P', 'J'))
+print('Python' in course) #boolean in indicates on boolean value
+print('python' in course) #boolean False because Python with a capital letter
+
+
+#Arithmetic operations
+
+# test update
+
